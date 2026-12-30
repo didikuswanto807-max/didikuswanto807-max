@@ -1,16 +1,21 @@
-## Hi there 👋
+# Halo, saya Didi Kuswanto 👋
 
-<!--
-**didikuswanto807-max/didikuswanto807-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Clipper, content creator, dan penulis dari Jakarta, Indonesia. Saya membangun dari nol, hanya dengan HP, dan mendokumentasikan prosesnya secara terbuka.
 
-Here are some ideas to get you started:
+## Yang saya kerjakan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎬 **Clipping video pendek** — kampanye brand dan pack rips, hook 2 detik pertama, caption sesuai brief
+- 📺 **Konten psikologi hubungan** — channel Pahami Dia, video pendek dua kali sehari
+- ✍️ **Menulis** — ebook, cerpen, dan puisi
+- 🤖 **Otomasi dengan AI** — pipeline produksi video dan riset peluang dengan bantuan agen AI
+
+## Channel
+
+- YouTube Pahami Dia: https://www.youtube.com/@pahamidia
+- YouTube Lapis Pack Clips: https://www.youtube.com/@LapisPackClips
+- Instagram: https://www.instagram.com/pahamidia.id
+- TikTok Klip Harian: https://www.tiktok.com/@klipharianid
+
+## Prinsip kerja
+
+Sistem dulu, uang mengikuti. Konsistensi harian, proses yang jujur, dan hasil yang bisa diverifikasi.
